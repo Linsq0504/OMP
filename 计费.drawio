@@ -432,7 +432,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;特色产品/一口价产品&lt;/div&gt;锁定的所见即所得费率" vertex="1">
-          <mxGeometry height="60" width="150" x="150" y="690" as="geometry" />
+          <mxGeometry height="60" width="150" x="150" y="750" as="geometry" />
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-5" edge="1" parent="1" source="nVSupKvNfthibmRgLqKY-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nVSupKvNfthibmRgLqKY-4">
           <mxGeometry relative="1" as="geometry" />
@@ -441,7 +441,7 @@
           <mxGeometry height="60" width="120" x="165" y="875" as="geometry" />
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="按Tariff计费（兜底）" vertex="1">
-          <mxGeometry height="60" width="120" x="165" y="1060" as="geometry" />
+          <mxGeometry height="60" width="120" x="165" y="1000" as="geometry" />
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;b&gt;拖车费&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;费用code 127&lt;/li&gt;&lt;li&gt;应收CNY 1200&lt;/li&gt;&lt;li&gt;付款人 美的&lt;/li&gt;&lt;li&gt;收款公司 上海&lt;/li&gt;&lt;/ul&gt;" vertex="1">
           <mxGeometry height="110" width="140" x="760" y="300" as="geometry" />
@@ -488,6 +488,9 @@
         </mxCell>
         <mxCell id="B-Osh_vSihPcR8XljRni-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;" value="CBS" vertex="1">
           <mxGeometry height="101" width="260" x="1070" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="E2KdufEAGVVWCqEw7xRE-1" parent="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="当前TMS的计费优先级" vertex="1">
+          <mxGeometry height="30" width="140" x="50" y="700" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
