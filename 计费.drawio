@@ -523,6 +523,9 @@
         <mxCell id="E2KdufEAGVVWCqEw7xRE-1" parent="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="当前TMS的计费优先级" vertex="1">
           <mxGeometry height="30" width="140" x="50" y="700" as="geometry" />
         </mxCell>
+        <mxCell id="slyPeXyH42iKU0ppm0FO-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;偶发目前现状，大多数是手工触发计费的&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; -大多数手工录入&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space:pre&quot;&gt;&#x9;&#x9;&#x9;&lt;/span&gt;-由（供应商）提交偶发费用AP--- 供应商通过TMS提交偶发费用!&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space:pre&quot;&gt;&#x9;&#x9;&#x9;&lt;/span&gt;-口岸再与客户核对该偶发费用，客户如果确认&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space:pre&quot;&gt;&#x9;&#x9;&#x9;&lt;/span&gt;-生成应收&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space:pre&quot;&gt;&#x9;&#x9;&#x9;&#x9;&lt;/span&gt;-1 TMS功能 AR=AP ，每一笔AP的附加费都会请地服确认是否直接转为AR。&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space:pre&quot;&gt;&#x9;&#x9;&#x9;&#x9;&lt;/span&gt;-2 手工录入一笔AR&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; -3 基于合约、费率表计算，比如按箱燃油附加费，类似于FAF（类似于固收）&lt;/div&gt;" vertex="1">
+          <mxGeometry height="185" width="540" x="410" y="750" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
@@ -582,25 +585,25 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;请CBS提供目前的TMS ECP接口，分析接口Schema&lt;/font&gt;" vertex="1">
-          <mxGeometry height="60" width="383" x="235" y="211" as="geometry" />
+          <mxGeometry height="60" width="383" x="227" y="245" as="geometry" />
         </mxCell>
         <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;请TMS、ECP分享计费逻辑，分析、考虑如何在OMP实现&lt;/font&gt;" vertex="1">
-          <mxGeometry height="60" width="383" x="737" y="213" as="geometry" />
+          <mxGeometry height="60" width="383" x="734" y="247" as="geometry" />
         </mxCell>
         <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-size: 18px;&quot;&gt;梳理产品规则的相关逻辑，(目前)包括优惠和一口价规则&lt;/span&gt;" vertex="1">
-          <mxGeometry height="60" width="383" x="737" y="292" as="geometry" />
+          <mxGeometry height="60" width="383" x="734" y="326" as="geometry" />
         </mxCell>
         <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;确定框架方案后:&lt;/font&gt;" vertex="1">
           <mxGeometry height="30" width="237" x="63" y="104" as="geometry" />
         </mxCell>
         <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;接口&lt;/font&gt;" vertex="1">
-          <mxGeometry height="60" width="120" x="235" y="138" as="geometry" />
+          <mxGeometry height="60" width="120" x="227" y="172" as="geometry" />
         </mxCell>
         <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;计费逻辑&lt;/font&gt;" vertex="1">
-          <mxGeometry height="60" width="383" x="737" y="145" as="geometry" />
+          <mxGeometry height="60" width="383" x="734" y="179" as="geometry" />
         </mxCell>
         <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;开始与UCM讨论接口，校验和计费方案&lt;/font&gt;" vertex="1">
-          <mxGeometry height="60" width="383" x="235" y="292" as="geometry" />
+          <mxGeometry height="60" width="383" x="227" y="326" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
