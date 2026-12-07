@@ -617,6 +617,9 @@
         <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;设计与UCM的数据接口，包括校验和获取合约信息等能力&lt;/font&gt;" vertex="1">
           <mxGeometry height="60" width="383" x="227" y="326" as="geometry" />
         </mxCell>
+        <mxCell id="uloiPyJA-tZkpCT3EA8--1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;产品规则是做接口对接PMP，或者下单时落地到订单&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="383" x="227" y="415" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
