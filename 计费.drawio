@@ -211,7 +211,7 @@
           <mxGeometry height="30" width="60" x="650" y="526" as="geometry" />
         </mxCell>
         <mxCell id="cWtdg3Krxi_0eTrYN1Mu-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="应收" vertex="1">
-          <mxGeometry height="30" width="60" x="675" y="740" as="geometry" />
+          <mxGeometry height="30" width="60" x="675" y="730" as="geometry" />
         </mxCell>
         <mxCell id="cWtdg3Krxi_0eTrYN1Mu-13" collapsed="1" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;align=center;" value="产品规则-优惠" vertex="1">
           <mxGeometry height="30" width="90" x="70" y="1300" as="geometry">
@@ -230,10 +230,10 @@
           <mxGeometry height="30" width="240" y="30" as="geometry" />
         </mxCell>
         <mxCell id="cWtdg3Krxi_0eTrYN1Mu-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="计费逻辑" vertex="1">
-          <mxGeometry height="60" width="120" x="650" y="670" as="geometry" />
+          <mxGeometry height="60" width="120" x="645" y="670" as="geometry" />
         </mxCell>
         <mxCell id="cWtdg3Krxi_0eTrYN1Mu-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="计费逻辑" vertex="1">
-          <mxGeometry height="60" width="120" x="800" y="1225" as="geometry" />
+          <mxGeometry height="60" width="120" x="795" y="1222" as="geometry" />
         </mxCell>
         <mxCell id="cWtdg3Krxi_0eTrYN1Mu-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="计费模块" vertex="1">
           <mxGeometry height="60" width="120" x="540" y="1080" as="geometry" />
