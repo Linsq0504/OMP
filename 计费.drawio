@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" pages="5">
+<mxfile host="app.diagrams.net" pages="6">
   <diagram id="xYiWqz1pEpzMxZmzA9jL" name="财务结算流程">
     <mxGraphModel dx="1344" dy="681" grid="0" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3000" pageHeight="4000" math="0" shadow="0">
       <root>
@@ -532,7 +532,7 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="c9HB-SzuWLuigAKP3hfd-1" collapsed="1" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;align=center;" value="拖车运费" vertex="1">
-          <mxGeometry height="30" width="90" x="310" y="670" as="geometry">
+          <mxGeometry height="30" width="90" x="120" y="280" as="geometry">
             <mxRectangle height="210" width="240" x="50" y="1030" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
@@ -555,7 +555,7 @@
           <mxGeometry height="30" width="240" y="180" as="geometry" />
         </mxCell>
         <mxCell id="c9HB-SzuWLuigAKP3hfd-8" collapsed="1" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;align=center;" value="产品规则-优惠" vertex="1">
-          <mxGeometry height="30" width="90" x="480" y="670" as="geometry">
+          <mxGeometry height="30" width="90" x="290" y="280" as="geometry">
             <mxRectangle height="60" width="240" x="70" y="1200" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
@@ -563,7 +563,7 @@
           <mxGeometry height="30" width="240" y="30" as="geometry" />
         </mxCell>
         <mxCell id="c9HB-SzuWLuigAKP3hfd-10" collapsed="1" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;align=center;" value="产品规则-一口价" vertex="1">
-          <mxGeometry height="30" width="90" x="650" y="670" as="geometry">
+          <mxGeometry height="30" width="90" x="460" y="280" as="geometry">
             <mxRectangle height="60" width="240" x="70" y="1300" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
@@ -571,7 +571,36 @@
           <mxGeometry height="30" width="240" y="30" as="geometry" />
         </mxCell>
         <mxCell id="-zqX2DzP8SEbKvr8i8yE-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="基于现有的TMS/ECP -&amp;gt;CBS的接口逻辑，考虑如何实现产品规则&lt;div&gt;丹阳一口价目前是已经实现产品规则的一个样例&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="350" x="280" y="440" as="geometry" />
+          <mxGeometry height="30" width="350" x="110" y="170" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="kajTtPqxnU_OeefDqSFA" name="第 6 页">
+    <mxGraphModel dx="1653" dy="838" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3000" pageHeight="4000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;请CBS提供目前的TMS ECP接口，分析接口Schema&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="383" x="235" y="211" as="geometry" />
+        </mxCell>
+        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;请TMS、ECP分享计费逻辑，分析、考虑如何在OMP实现&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="383" x="737" y="213" as="geometry" />
+        </mxCell>
+        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-size: 18px;&quot;&gt;梳理产品规则的相关逻辑，(目前)包括优惠和一口价规则&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="383" x="737" y="292" as="geometry" />
+        </mxCell>
+        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;确定框架方案后:&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="237" x="63" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;接口&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="235" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;计费逻辑&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="383" x="737" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;开始与UCM讨论接口，校验和计费方案&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="383" x="235" y="292" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
