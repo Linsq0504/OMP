@@ -1,4 +1,123 @@
 <mxfile host="app.diagrams.net" pages="4">
+  <diagram id="ST1uzh7Xt2OKlMoyDIfx" name="整体概述">
+    <mxGraphModel dx="795" dy="478" grid="0" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4000" pageHeight="5000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="FcE65opLfidOxdbpqFZP-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;" value="TMS" vertex="1">
+          <mxGeometry height="60" width="120" x="1010" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="FcE65opLfidOxdbpqFZP-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;" value="ECP" vertex="1">
+          <mxGeometry height="60" width="120" x="1140" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="FcE65opLfidOxdbpqFZP-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;" value="CBS" vertex="1">
+          <mxGeometry height="60" width="498" x="780" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="FcE65opLfidOxdbpqFZP-4" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#66FFFF;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="880" y="500" as="sourcePoint" />
+            <mxPoint x="880" y="770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FcE65opLfidOxdbpqFZP-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;" value="OMP" vertex="1">
+          <mxGeometry height="60" width="498" x="780" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="FcE65opLfidOxdbpqFZP-7" edge="1" parent="1" source="FcE65opLfidOxdbpqFZP-1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#FFFF33;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1070.15" y="620" as="sourcePoint" />
+            <mxPoint x="1070.15" y="770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uQNDMH5LuFrlwzGUM56N-3" collapsed="1" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;align=center;" value="拖车运费" vertex="1">
+          <mxGeometry height="30" width="90" x="70" y="900" as="geometry">
+            <mxRectangle height="210" width="240" x="70" y="1130" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uQNDMH5LuFrlwzGUM56N-4" parent="uQNDMH5LuFrlwzGUM56N-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Payer&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;Media" vertex="1">
+          <mxGeometry height="30" width="240" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="uQNDMH5LuFrlwzGUM56N-5" parent="uQNDMH5LuFrlwzGUM56N-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Invoice Office&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;SHA&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="240" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uQNDMH5LuFrlwzGUM56N-6" parent="uQNDMH5LuFrlwzGUM56N-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Charge Amount&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;1000" vertex="1">
+          <mxGeometry height="30" width="240" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="uQNDMH5LuFrlwzGUM56N-7" parent="uQNDMH5LuFrlwzGUM56N-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Charge Currency&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;USD" vertex="1">
+          <mxGeometry height="30" width="240" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="uQNDMH5LuFrlwzGUM56N-8" parent="uQNDMH5LuFrlwzGUM56N-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Charge Code&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;127" vertex="1">
+          <mxGeometry height="30" width="240" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="uQNDMH5LuFrlwzGUM56N-9" parent="uQNDMH5LuFrlwzGUM56N-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Charge Currency&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;USD" vertex="1">
+          <mxGeometry height="30" width="240" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="4zYjv__ZOdLZBYIKENRJ-1" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#FFFF33;exitX=0.583;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1200" y="610" as="sourcePoint" />
+            <mxPoint x="1200" y="770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;" value="TMS" vertex="1">
+          <mxGeometry height="60" width="120" x="177" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;" value="ECP" vertex="1">
+          <mxGeometry height="60" width="120" x="307" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;" value="CBS" vertex="1">
+          <mxGeometry height="60" width="534" x="67" y="785" as="geometry" />
+        </mxCell>
+        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;" value="OMP" vertex="1">
+          <mxGeometry height="60" width="544" x="57" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-6" edge="1" parent="1" source="cWtdg3Krxi_0eTrYN1Mu-1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#FFFF33;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="237.1500000000001" y="635" as="sourcePoint" />
+            <mxPoint x="237.1500000000001" y="785" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-7" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#FFFF33;exitX=0.583;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="367" y="625" as="sourcePoint" />
+            <mxPoint x="367" y="785" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="应收" vertex="1">
+          <mxGeometry height="30" width="60" x="272" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-13" collapsed="1" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;align=center;" value="产品规则-优惠" vertex="1">
+          <mxGeometry height="30" width="90" x="245" y="900" as="geometry">
+            <mxRectangle height="60" width="240" x="70" y="1200" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-14" parent="cWtdg3Krxi_0eTrYN1Mu-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="拖车费用优惠&amp;nbsp; &amp;nbsp;-100" vertex="1">
+          <mxGeometry height="30" width="240" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-20" collapsed="1" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;align=center;" value="产品规则-一口价" vertex="1">
+          <mxGeometry height="30" width="90" x="420" y="900" as="geometry">
+            <mxRectangle height="60" width="240" x="70" y="1300" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-21" parent="cWtdg3Krxi_0eTrYN1Mu-20" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="拖车+铁路&amp;nbsp; &amp;nbsp;1800" vertex="1">
+          <mxGeometry height="30" width="240" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="计费逻辑" vertex="1">
+          <mxGeometry height="60" width="120" x="242" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="计费逻辑" vertex="1">
+          <mxGeometry height="60" width="120" x="1075" y="602" as="geometry" />
+        </mxCell>
+        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;" value="计费模块" vertex="1">
+          <mxGeometry height="60" width="120" x="820" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;1，打通OMP-&amp;gt;CBS数据接口，传送应收费用和产品规则&lt;/font&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 14px;&quot;&gt;2，新建计费模块，实现TMS、ECP计费逻辑&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="360" x="60" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;&amp;nbsp;OMP-&amp;gt;CBS、TMS/ECP-&amp;gt;CBS接口有并行期，逐步切换。&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="380" x="50" y="290" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
   <diagram name="费用分类" id="QsBL2l2GIi-kOqyNIU9Z">
     <mxGraphModel dx="2204" dy="1117" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4000" pageHeight="5000" math="0" shadow="0">
       <root>
@@ -114,125 +233,6 @@
             <mxPoint x="1234" y="1751" as="sourcePoint" />
             <mxPoint x="1220" y="860" as="targetPoint" />
           </mxGeometry>
-        </mxCell>
-      </root>
-    </mxGraphModel>
-  </diagram>
-  <diagram id="ST1uzh7Xt2OKlMoyDIfx" name="整体概述">
-    <mxGraphModel dx="1243" dy="630" grid="0" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4000" pageHeight="5000" math="0" shadow="0">
-      <root>
-        <mxCell id="0" />
-        <mxCell id="1" parent="0" />
-        <mxCell id="FcE65opLfidOxdbpqFZP-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;" value="TMS" vertex="1">
-          <mxGeometry height="60" width="120" x="1010" y="550" as="geometry" />
-        </mxCell>
-        <mxCell id="FcE65opLfidOxdbpqFZP-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;" value="ECP" vertex="1">
-          <mxGeometry height="60" width="120" x="1140" y="550" as="geometry" />
-        </mxCell>
-        <mxCell id="FcE65opLfidOxdbpqFZP-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;" value="CBS" vertex="1">
-          <mxGeometry height="60" width="498" x="780" y="780" as="geometry" />
-        </mxCell>
-        <mxCell id="FcE65opLfidOxdbpqFZP-4" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#66FFFF;" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="880" y="500" as="sourcePoint" />
-            <mxPoint x="880" y="770" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="FcE65opLfidOxdbpqFZP-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;" value="OMP" vertex="1">
-          <mxGeometry height="60" width="498" x="780" y="430" as="geometry" />
-        </mxCell>
-        <mxCell id="FcE65opLfidOxdbpqFZP-7" edge="1" parent="1" source="FcE65opLfidOxdbpqFZP-1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#FFFF33;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="1070.15" y="620" as="sourcePoint" />
-            <mxPoint x="1070.15" y="770" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="uQNDMH5LuFrlwzGUM56N-3" collapsed="1" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;align=center;" value="拖车运费" vertex="1">
-          <mxGeometry height="30" width="90" x="70" y="900" as="geometry">
-            <mxRectangle height="210" width="240" x="70" y="1130" as="alternateBounds" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="uQNDMH5LuFrlwzGUM56N-4" parent="uQNDMH5LuFrlwzGUM56N-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Payer&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;Media" vertex="1">
-          <mxGeometry height="30" width="240" y="30" as="geometry" />
-        </mxCell>
-        <mxCell id="uQNDMH5LuFrlwzGUM56N-5" parent="uQNDMH5LuFrlwzGUM56N-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Invoice Office&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;SHA&amp;nbsp;" vertex="1">
-          <mxGeometry height="30" width="240" y="60" as="geometry" />
-        </mxCell>
-        <mxCell id="uQNDMH5LuFrlwzGUM56N-6" parent="uQNDMH5LuFrlwzGUM56N-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Charge Amount&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;1000" vertex="1">
-          <mxGeometry height="30" width="240" y="90" as="geometry" />
-        </mxCell>
-        <mxCell id="uQNDMH5LuFrlwzGUM56N-7" parent="uQNDMH5LuFrlwzGUM56N-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Charge Currency&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;USD" vertex="1">
-          <mxGeometry height="30" width="240" y="120" as="geometry" />
-        </mxCell>
-        <mxCell id="uQNDMH5LuFrlwzGUM56N-8" parent="uQNDMH5LuFrlwzGUM56N-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Charge Code&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;127" vertex="1">
-          <mxGeometry height="30" width="240" y="150" as="geometry" />
-        </mxCell>
-        <mxCell id="uQNDMH5LuFrlwzGUM56N-9" parent="uQNDMH5LuFrlwzGUM56N-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Charge Currency&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;USD" vertex="1">
-          <mxGeometry height="30" width="240" y="180" as="geometry" />
-        </mxCell>
-        <mxCell id="4zYjv__ZOdLZBYIKENRJ-1" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#FFFF33;exitX=0.583;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="1200" y="610" as="sourcePoint" />
-            <mxPoint x="1200" y="770" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;" value="TMS" vertex="1">
-          <mxGeometry height="60" width="120" x="177" y="565" as="geometry" />
-        </mxCell>
-        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;" value="ECP" vertex="1">
-          <mxGeometry height="60" width="120" x="307" y="565" as="geometry" />
-        </mxCell>
-        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;" value="CBS" vertex="1">
-          <mxGeometry height="60" width="534" x="67" y="785" as="geometry" />
-        </mxCell>
-        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;" value="OMP" vertex="1">
-          <mxGeometry height="60" width="544" x="57" y="430" as="geometry" />
-        </mxCell>
-        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-6" edge="1" parent="1" source="cWtdg3Krxi_0eTrYN1Mu-1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#FFFF33;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="237.1500000000001" y="635" as="sourcePoint" />
-            <mxPoint x="237.1500000000001" y="785" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-7" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#FFFF33;exitX=0.583;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="367" y="625" as="sourcePoint" />
-            <mxPoint x="367" y="785" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="应收" vertex="1">
-          <mxGeometry height="30" width="60" x="272" y="670" as="geometry" />
-        </mxCell>
-        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-13" collapsed="1" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;align=center;" value="产品规则-优惠" vertex="1">
-          <mxGeometry height="30" width="90" x="245" y="900" as="geometry">
-            <mxRectangle height="60" width="240" x="70" y="1200" as="alternateBounds" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-14" parent="cWtdg3Krxi_0eTrYN1Mu-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="拖车费用优惠&amp;nbsp; &amp;nbsp;-100" vertex="1">
-          <mxGeometry height="30" width="240" y="30" as="geometry" />
-        </mxCell>
-        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-20" collapsed="1" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;align=center;" value="产品规则-一口价" vertex="1">
-          <mxGeometry height="30" width="90" x="420" y="900" as="geometry">
-            <mxRectangle height="60" width="240" x="70" y="1300" as="alternateBounds" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-21" parent="cWtdg3Krxi_0eTrYN1Mu-20" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="拖车+铁路&amp;nbsp; &amp;nbsp;1800" vertex="1">
-          <mxGeometry height="30" width="240" y="30" as="geometry" />
-        </mxCell>
-        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="计费逻辑" vertex="1">
-          <mxGeometry height="60" width="120" x="242" y="610" as="geometry" />
-        </mxCell>
-        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="计费逻辑" vertex="1">
-          <mxGeometry height="60" width="120" x="1075" y="602" as="geometry" />
-        </mxCell>
-        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;" value="计费模块" vertex="1">
-          <mxGeometry height="60" width="120" x="820" y="460" as="geometry" />
-        </mxCell>
-        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;1，打通OMP-&amp;gt;CBS数据接口，传送应收费用和产品规则&lt;/font&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 14px;&quot;&gt;2，新建计费模块，实现TMS、ECP计费逻辑&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="360" x="60" y="230" as="geometry" />
-        </mxCell>
-        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;&amp;nbsp;OMP-&amp;gt;CBS、TMS/ECP-&amp;gt;CBS接口有并行期，逐步切换。&lt;/span&gt;" vertex="1">
-          <mxGeometry height="30" width="380" x="50" y="290" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
