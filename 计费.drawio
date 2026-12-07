@@ -50,7 +50,7 @@
         <mxCell id="sXMK2PXydvBI7O_SqVes-14" parent="sXMK2PXydvBI7O_SqVes-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="海运费&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;USD 1000" vertex="1">
           <mxGeometry height="30" width="171" y="30" as="geometry" />
         </mxCell>
-        <mxCell id="sXMK2PXydvBI7O_SqVes-15" parent="sXMK2PXydvBI7O_SqVes-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="燃油附加费&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;CNY 500" vertex="1">
+        <mxCell id="sXMK2PXydvBI7O_SqVes-15" parent="sXMK2PXydvBI7O_SqVes-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="FAF燃油附加费CNY 500" vertex="1">
           <mxGeometry height="30" width="171" y="60" as="geometry" />
         </mxCell>
         <mxCell id="sXMK2PXydvBI7O_SqVes-16" parent="sXMK2PXydvBI7O_SqVes-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="订舱费&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;CNY 200" vertex="1">
@@ -64,7 +64,7 @@
         <mxCell id="sXMK2PXydvBI7O_SqVes-18" parent="sXMK2PXydvBI7O_SqVes-17" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="海运费&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;USD 1000" vertex="1">
           <mxGeometry height="30" width="171" y="30" as="geometry" />
         </mxCell>
-        <mxCell id="sXMK2PXydvBI7O_SqVes-19" parent="sXMK2PXydvBI7O_SqVes-17" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="FAF燃油附加&lt;div&gt;费&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;CNY 200&lt;/div&gt;" vertex="1">
+        <mxCell id="sXMK2PXydvBI7O_SqVes-19" parent="sXMK2PXydvBI7O_SqVes-17" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="FAF燃油附加&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;费&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;CNY 200&lt;/span&gt;" vertex="1">
           <mxGeometry height="30" width="171" y="60" as="geometry" />
         </mxCell>
         <mxCell id="sXMK2PXydvBI7O_SqVes-20" parent="sXMK2PXydvBI7O_SqVes-17" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="订舱费&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;CNY 200" vertex="1">
@@ -92,7 +92,7 @@
         <mxCell id="sXMK2PXydvBI7O_SqVes-26" parent="sXMK2PXydvBI7O_SqVes-25" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="海运费&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;USD 1000" vertex="1">
           <mxGeometry height="30" width="171" y="30" as="geometry" />
         </mxCell>
-        <mxCell id="sXMK2PXydvBI7O_SqVes-27" parent="sXMK2PXydvBI7O_SqVes-25" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="FAF&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; CNY 500" vertex="1">
+        <mxCell id="sXMK2PXydvBI7O_SqVes-27" parent="sXMK2PXydvBI7O_SqVes-25" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="FAF燃油附加费CNY 500" vertex="1">
           <mxGeometry height="30" width="171" y="60" as="geometry" />
         </mxCell>
         <mxCell id="sXMK2PXydvBI7O_SqVes-38" parent="sXMK2PXydvBI7O_SqVes-25" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="订舱费&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; CNY 200" vertex="1">
@@ -112,11 +112,31 @@
         <mxCell id="sXMK2PXydvBI7O_SqVes-30" parent="sXMK2PXydvBI7O_SqVes-29" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="海运费&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;USD 3000" vertex="1">
           <mxGeometry height="30" width="171" y="30" as="geometry" />
         </mxCell>
-        <mxCell id="sXMK2PXydvBI7O_SqVes-31" parent="sXMK2PXydvBI7O_SqVes-29" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="FAF燃油附加费&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;CNY 200" vertex="1">
+        <mxCell id="sXMK2PXydvBI7O_SqVes-31" parent="sXMK2PXydvBI7O_SqVes-29" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="FAF燃油附加费CNY 200" vertex="1">
           <mxGeometry height="30" width="171" y="60" as="geometry" />
         </mxCell>
         <mxCell id="sXMK2PXydvBI7O_SqVes-32" parent="sXMK2PXydvBI7O_SqVes-29" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="订舱费&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;CNY 400" vertex="1">
           <mxGeometry height="30" width="171" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="sXMK2PXydvBI7O_SqVes-41" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Invoice2 发票2" vertex="1">
+          <mxGeometry height="180" width="171" x="1814" y="444" as="geometry">
+            <mxRectangle height="30" width="71" x="1210" y="145" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sXMK2PXydvBI7O_SqVes-42" parent="sXMK2PXydvBI7O_SqVes-41" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="海运费&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;USD 1000" vertex="1">
+          <mxGeometry height="30" width="171" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="sXMK2PXydvBI7O_SqVes-43" parent="sXMK2PXydvBI7O_SqVes-41" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="FAF燃油附加费CNY 200" vertex="1">
+          <mxGeometry height="30" width="171" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="sXMK2PXydvBI7O_SqVes-44" parent="sXMK2PXydvBI7O_SqVes-41" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="订舱费&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;CNY 200" vertex="1">
+          <mxGeometry height="30" width="171" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="sXMK2PXydvBI7O_SqVes-45" parent="sXMK2PXydvBI7O_SqVes-41" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="海运费&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;USD 2000" vertex="1">
+          <mxGeometry height="30" width="171" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="sXMK2PXydvBI7O_SqVes-46" parent="sXMK2PXydvBI7O_SqVes-41" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="订舱费&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;CNY 200" vertex="1">
+          <mxGeometry height="30" width="171" y="150" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
