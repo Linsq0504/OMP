@@ -214,7 +214,7 @@
           <mxGeometry height="30" width="60" x="660" y="740" as="geometry" />
         </mxCell>
         <mxCell id="cWtdg3Krxi_0eTrYN1Mu-13" collapsed="1" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;align=center;" value="产品规则-优惠" vertex="1">
-          <mxGeometry height="30" width="90" x="70" y="1200" as="geometry">
+          <mxGeometry height="30" width="90" x="70" y="1300" as="geometry">
             <mxRectangle height="60" width="240" x="70" y="1200" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
@@ -222,7 +222,7 @@
           <mxGeometry height="30" width="240" y="30" as="geometry" />
         </mxCell>
         <mxCell id="cWtdg3Krxi_0eTrYN1Mu-20" collapsed="1" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;align=center;" value="产品规则-一口价" vertex="1">
-          <mxGeometry height="30" width="90" x="70" y="1270" as="geometry">
+          <mxGeometry height="30" width="90" x="70" y="1520" as="geometry">
             <mxRectangle height="60" width="240" x="70" y="1300" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
