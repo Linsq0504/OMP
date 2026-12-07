@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" pages="6">
   <diagram id="xYiWqz1pEpzMxZmzA9jL" name="财务对客应收结算流程">
-    <mxGraphModel dx="1489" dy="755" grid="0" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3000" pageHeight="4000" math="0" shadow="0">
+    <mxGraphModel grid="0" page="1" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="3000" pageHeight="4000" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -12,19 +12,19 @@
             <mxPoint x="759" y="346.5" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="sXMK2PXydvBI7O_SqVes-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;计费&lt;/font&gt;" vertex="1">
+        <mxCell id="sXMK2PXydvBI7O_SqVes-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;计费-资源系统&lt;/font&gt;" vertex="1">
           <mxGeometry height="60" width="362" x="577" y="155" as="geometry" />
         </mxCell>
         <mxCell id="M2KIjYsQzm7M4SzFtX3i-1" edge="1" parent="1" source="sXMK2PXydvBI7O_SqVes-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="sXMK2PXydvBI7O_SqVes-4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="sXMK2PXydvBI7O_SqVes-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;开票&lt;/font&gt;" vertex="1">
+        <mxCell id="sXMK2PXydvBI7O_SqVes-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;开票-CBS&lt;/font&gt;" vertex="1">
           <mxGeometry height="60" width="362" x="577" y="344" as="geometry" />
         </mxCell>
-        <mxCell id="sXMK2PXydvBI7O_SqVes-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;核销&lt;/font&gt;" vertex="1">
+        <mxCell id="sXMK2PXydvBI7O_SqVes-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;核销-CBS&lt;/font&gt;" vertex="1">
           <mxGeometry height="60" width="362" x="577" y="656" as="geometry" />
         </mxCell>
-        <mxCell id="sXMK2PXydvBI7O_SqVes-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;付款&lt;/font&gt;" vertex="1">
+        <mxCell id="sXMK2PXydvBI7O_SqVes-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;付款-CBS&lt;/font&gt;" vertex="1">
           <mxGeometry height="60" width="362" x="577" y="489" as="geometry" />
         </mxCell>
         <mxCell id="sXMK2PXydvBI7O_SqVes-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;生成应收账(对账单)：&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&amp;nbsp; &amp;nbsp; 客户在ECBS在线查对账单&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&amp;nbsp; &amp;nbsp; 或者线下收对账单&lt;/font&gt;&lt;/div&gt;" vertex="1">
@@ -46,7 +46,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="sXMK2PXydvBI7O_SqVes-13" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="B/L1 应收账1" vertex="1">
-          <mxGeometry height="120" width="171" x="1400" y="145" as="geometry">
+          <mxGeometry height="120" width="171" x="1337" y="144.5" as="geometry">
             <mxRectangle height="30" width="71" x="1210" y="145" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
@@ -60,7 +60,7 @@
           <mxGeometry height="30" width="171" y="90" as="geometry" />
         </mxCell>
         <mxCell id="sXMK2PXydvBI7O_SqVes-17" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="B/L2 应收账2" vertex="1">
-          <mxGeometry height="120" width="171" x="1400" y="301" as="geometry">
+          <mxGeometry height="120" width="171" x="1337" y="300.5" as="geometry">
             <mxRectangle height="30" width="71" x="1210" y="145" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
@@ -74,7 +74,7 @@
           <mxGeometry height="30" width="171" y="90" as="geometry" />
         </mxCell>
         <mxCell id="sXMK2PXydvBI7O_SqVes-21" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="B/L3 应收账3" vertex="1">
-          <mxGeometry height="90" width="171" x="1400" y="484" as="geometry">
+          <mxGeometry height="90" width="171" x="1337" y="483.5" as="geometry">
             <mxRectangle height="30" width="71" x="1210" y="145" as="alternateBounds" />
           </mxGeometry>
         </mxCell>
@@ -205,7 +205,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="ST1uzh7Xt2OKlMoyDIfx" name="整体架构">
-    <mxGraphModel grid="0" page="1" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="4000" pageHeight="5000" math="0" shadow="0">
+    <mxGraphModel dx="1378" dy="698" grid="0" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4000" pageHeight="5000" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -286,9 +286,6 @@
             <mxPoint x="442" y="785" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="cWtdg3Krxi_0eTrYN1Mu-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="应收" vertex="1">
-          <mxGeometry height="30" width="60" x="347" y="670" as="geometry" />
-        </mxCell>
         <mxCell id="cWtdg3Krxi_0eTrYN1Mu-13" collapsed="1" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;align=center;" value="产品规则-优惠" vertex="1">
           <mxGeometry height="30" width="90" x="320" y="900" as="geometry">
             <mxRectangle height="60" width="240" x="70" y="1200" as="alternateBounds" />
@@ -326,8 +323,8 @@
         <mxCell id="ccvuPplhE-68nOtjbNWV-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;" value="PMP" vertex="1">
           <mxGeometry height="60" width="120" x="1014" y="569" as="geometry" />
         </mxCell>
-        <mxCell id="ccvuPplhE-68nOtjbNWV-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="端到端/产品-订单&amp;nbsp;" vertex="1">
-          <mxGeometry height="30" width="99" x="1011" y="396" as="geometry" />
+        <mxCell id="ccvuPplhE-68nOtjbNWV-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="全链逻辑/产品-订单&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="112" x="1011" y="396" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
