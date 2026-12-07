@@ -118,78 +118,8 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram id="qva1bVJQTc-0oyURac0m" name="第 2 页">
-    <mxGraphModel dx="1653" dy="838" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4000" pageHeight="5000" math="0" shadow="0">
-      <root>
-        <mxCell id="0" />
-        <mxCell id="1" parent="0" />
-        <mxCell id="iVN8OFDR-4omYjQs_-ul-28" edge="1" parent="1" source="iVN8OFDR-4omYjQs_-ul-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="iVN8OFDR-4omYjQs_-ul-2">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="iVN8OFDR-4omYjQs_-ul-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="产品" vertex="1">
-          <mxGeometry height="60" width="120" x="110" y="120" as="geometry" />
-        </mxCell>
-        <mxCell id="iVN8OFDR-4omYjQs_-ul-27" edge="1" parent="1" source="iVN8OFDR-4omYjQs_-ul-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="iVN8OFDR-4omYjQs_-ul-26">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="iVN8OFDR-4omYjQs_-ul-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="订单" vertex="1">
-          <mxGeometry height="60" width="120" x="110" y="310" as="geometry" />
-        </mxCell>
-        <mxCell id="iVN8OFDR-4omYjQs_-ul-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="合约-UCM" vertex="1">
-          <mxGeometry height="60" width="120" x="460" y="320" as="geometry" />
-        </mxCell>
-        <mxCell id="iVN8OFDR-4omYjQs_-ul-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="海运：持约，产品下单&lt;div&gt;陆运：产品下单&lt;/div&gt;" vertex="1">
-          <mxGeometry height="170" width="200" x="1630" y="160" as="geometry" />
-        </mxCell>
-        <mxCell id="iVN8OFDR-4omYjQs_-ul-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="AEU3 上海-汉堡" vertex="1">
-          <mxGeometry height="50" width="300" x="1010" y="350" as="geometry" />
-        </mxCell>
-        <mxCell id="iVN8OFDR-4omYjQs_-ul-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="Tariff公价本：&lt;div&gt;&amp;nbsp;1000USD per container - floating&lt;/div&gt;" vertex="1">
-          <mxGeometry height="50" width="240" x="720" y="190" as="geometry" />
-        </mxCell>
-        <mxCell id="iVN8OFDR-4omYjQs_-ul-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="合约1 客户A:&amp;nbsp; amount = Tariff -100" vertex="1">
-          <mxGeometry height="50" width="185" x="1020" y="440" as="geometry" />
-        </mxCell>
-        <mxCell id="iVN8OFDR-4omYjQs_-ul-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="合约2 客户B: 1100USD" vertex="1">
-          <mxGeometry height="50" width="170" x="1020" y="620" as="geometry" />
-        </mxCell>
-        <mxCell id="iVN8OFDR-4omYjQs_-ul-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Floating: 1月1日-1月31日&lt;div&gt;Fixed: 具体的金额&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="210" x="1020" y="520" as="geometry" />
-        </mxCell>
-        <mxCell id="iVN8OFDR-4omYjQs_-ul-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1，销售事先签好的 --&lt;div&gt;2，客户零售当场买的，按Tariff计价 -- 本票&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="250" x="620" y="380" as="geometry" />
-        </mxCell>
-        <mxCell id="iVN8OFDR-4omYjQs_-ul-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="OMP- order订单---&lt;div&gt;1，拖车：中国拖车产品 。。。。&lt;/div&gt;&lt;div&gt;&lt;div&gt;2，产品类型：基础.&lt;/div&gt;&lt;div&gt;3，FC号/.Lc号码版本&lt;/div&gt;&lt;div&gt;4，Fix&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="140" width="400" x="300" y="50" as="geometry" />
-        </mxCell>
-        <mxCell id="iVN8OFDR-4omYjQs_-ul-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="PMP&lt;br&gt;整合单资源产品&lt;div&gt;打包组合&lt;/div&gt;&lt;div&gt;中国拖车基础产品+&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;增值服务金牌管家产品 Floating + fix&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="340" x="1260" y="530" as="geometry" />
-        </mxCell>
-        <mxCell id="iVN8OFDR-4omYjQs_-ul-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="资源系统的单资源产品&lt;div&gt;增值服务金牌管家产品&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="150" x="1260" y="630" as="geometry" />
-        </mxCell>
-        <mxCell id="iVN8OFDR-4omYjQs_-ul-24" edge="1" parent="1" source="iVN8OFDR-4omYjQs_-ul-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.008;entryY=0.383;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="iVN8OFDR-4omYjQs_-ul-3">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="iVN8OFDR-4omYjQs_-ul-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="持约：UCM给你的合约，里面要带产品&lt;div&gt;合约1， 中国大陆常规拖车产品 产品ID&lt;/div&gt;&lt;div&gt;合约2，华南金牌管家产品&amp;nbsp; 产品ID&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="245" width="270" x="120" y="570" as="geometry" />
-        </mxCell>
-        <mxCell id="iVN8OFDR-4omYjQs_-ul-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="TMS" vertex="1">
-          <mxGeometry height="60" width="120" x="110" y="470" as="geometry" />
-        </mxCell>
-      </root>
-    </mxGraphModel>
-  </diagram>
-  <diagram id="Nft9pcXT8YhsITK5JJXz" name="实现计算逻辑">
-    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="4000" pageHeight="5000" math="0" shadow="0">
-      <root>
-        <mxCell id="0" />
-        <mxCell id="1" parent="0" />
-      </root>
-    </mxGraphModel>
-  </diagram>
-  <diagram id="ST1uzh7Xt2OKlMoyDIfx" name="实现数据接口">
-    <mxGraphModel grid="0" page="1" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="4000" pageHeight="5000" math="0" shadow="0">
+  <diagram id="ST1uzh7Xt2OKlMoyDIfx" name="整体概述">
+    <mxGraphModel dx="1243" dy="630" grid="0" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4000" pageHeight="5000" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -303,6 +233,88 @@
         </mxCell>
         <mxCell id="cWtdg3Krxi_0eTrYN1Mu-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;&amp;nbsp;OMP-&amp;gt;CBS、TMS/ECP-&amp;gt;CBS接口有并行期，逐步切换。&lt;/span&gt;" vertex="1">
           <mxGeometry height="30" width="380" x="50" y="290" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="Nft9pcXT8YhsITK5JJXz" name="实现计算逻辑">
+    <mxGraphModel dx="1653" dy="838" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4000" pageHeight="5000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="UGLpp-kSMj_DFvheMoXC-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="计费逻辑" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="UGLpp-kSMj_DFvheMoXC-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="合约OrTariff 费率" vertex="1">
+          <mxGeometry height="60" width="120" x="260" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="UGLpp-kSMj_DFvheMoXC-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="订单信息" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="UGLpp-kSMj_DFvheMoXC-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="产品规则" vertex="1">
+          <mxGeometry height="60" width="120" x="400" y="340" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="qva1bVJQTc-0oyURac0m" name="第 2 页">
+    <mxGraphModel dx="1759" dy="891" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4000" pageHeight="5000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="iVN8OFDR-4omYjQs_-ul-28" edge="1" parent="1" source="iVN8OFDR-4omYjQs_-ul-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="iVN8OFDR-4omYjQs_-ul-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iVN8OFDR-4omYjQs_-ul-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="产品" vertex="1">
+          <mxGeometry height="60" width="120" x="110" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="iVN8OFDR-4omYjQs_-ul-27" edge="1" parent="1" source="iVN8OFDR-4omYjQs_-ul-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="iVN8OFDR-4omYjQs_-ul-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iVN8OFDR-4omYjQs_-ul-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="订单" vertex="1">
+          <mxGeometry height="60" width="120" x="110" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="iVN8OFDR-4omYjQs_-ul-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="合约-UCM" vertex="1">
+          <mxGeometry height="60" width="120" x="460" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="iVN8OFDR-4omYjQs_-ul-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="海运：持约，产品下单&lt;div&gt;陆运：产品下单&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="200" x="1630" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="iVN8OFDR-4omYjQs_-ul-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="AEU3 上海-汉堡" vertex="1">
+          <mxGeometry height="50" width="300" x="1010" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="iVN8OFDR-4omYjQs_-ul-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="Tariff公价本：&lt;div&gt;&amp;nbsp;1000USD per container - floating&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="240" x="720" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="iVN8OFDR-4omYjQs_-ul-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="合约1 客户A:&amp;nbsp; amount = Tariff -100" vertex="1">
+          <mxGeometry height="50" width="185" x="1020" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="iVN8OFDR-4omYjQs_-ul-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="合约2 客户B: 1100USD" vertex="1">
+          <mxGeometry height="50" width="170" x="1020" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="iVN8OFDR-4omYjQs_-ul-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Floating: 1月1日-1月31日&lt;div&gt;Fixed: 具体的金额&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="210" x="1020" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="iVN8OFDR-4omYjQs_-ul-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="1，销售事先签好的 --&lt;div&gt;2，客户零售当场买的，按Tariff计价 -- 本票&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="250" x="620" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="iVN8OFDR-4omYjQs_-ul-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="OMP- order订单---&lt;div&gt;1，拖车：中国拖车产品 。。。。&lt;/div&gt;&lt;div&gt;&lt;div&gt;2，产品类型：基础.&lt;/div&gt;&lt;div&gt;3，FC号/.Lc号码版本&lt;/div&gt;&lt;div&gt;4，Fix&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="400" x="300" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="iVN8OFDR-4omYjQs_-ul-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="PMP&lt;br&gt;整合单资源产品&lt;div&gt;打包组合&lt;/div&gt;&lt;div&gt;中国拖车基础产品+&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;增值服务金牌管家产品 Floating + fix&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="340" x="1260" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="iVN8OFDR-4omYjQs_-ul-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="资源系统的单资源产品&lt;div&gt;增值服务金牌管家产品&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="1260" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="iVN8OFDR-4omYjQs_-ul-24" edge="1" parent="1" source="iVN8OFDR-4omYjQs_-ul-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.008;entryY=0.383;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="iVN8OFDR-4omYjQs_-ul-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iVN8OFDR-4omYjQs_-ul-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="持约：UCM给你的合约，里面要带产品&lt;div&gt;合约1， 中国大陆常规拖车产品 产品ID&lt;/div&gt;&lt;div&gt;合约2，华南金牌管家产品&amp;nbsp; 产品ID&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="245" width="270" x="120" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="iVN8OFDR-4omYjQs_-ul-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="TMS" vertex="1">
+          <mxGeometry height="60" width="120" x="110" y="470" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
