@@ -480,7 +480,7 @@
         <mxCell id="nVSupKvNfthibmRgLqKY-5" edge="1" parent="1" source="nVSupKvNfthibmRgLqKY-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nVSupKvNfthibmRgLqKY-4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="nVSupKvNfthibmRgLqKY-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="按合约计费" vertex="1">
+        <mxCell id="nVSupKvNfthibmRgLqKY-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="按客户专属合约计费" vertex="1">
           <mxGeometry height="60" width="120" x="165" y="875" as="geometry" />
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="按Tariff计费（兜底）" vertex="1">
