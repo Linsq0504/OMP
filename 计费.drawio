@@ -242,17 +242,26 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="nVSupKvNfthibmRgLqKY-12" edge="1" parent="1" source="UGLpp-kSMj_DFvheMoXC-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nVSupKvNfthibmRgLqKY-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="UGLpp-kSMj_DFvheMoXC-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="计费逻辑" vertex="1">
-          <mxGeometry height="60" width="120" x="120" y="230" as="geometry" />
+          <mxGeometry height="60" width="260" x="350" y="390" as="geometry" />
         </mxCell>
-        <mxCell id="UGLpp-kSMj_DFvheMoXC-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="合约OrTariff 费率" vertex="1">
-          <mxGeometry height="60" width="120" x="300" y="310" as="geometry" />
+        <mxCell id="nVSupKvNfthibmRgLqKY-10" edge="1" parent="1" source="UGLpp-kSMj_DFvheMoXC-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UGLpp-kSMj_DFvheMoXC-1">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UGLpp-kSMj_DFvheMoXC-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="订单信息" vertex="1">
-          <mxGeometry height="60" width="120" x="160" y="310" as="geometry" />
+        <mxCell id="UGLpp-kSMj_DFvheMoXC-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="合约OrTariff 费率 - 苏州-&amp;gt;上海 CNY1200" vertex="1">
+          <mxGeometry height="60" width="160" x="120" y="390" as="geometry" />
         </mxCell>
-        <mxCell id="UGLpp-kSMj_DFvheMoXC-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="产品规则" vertex="1">
-          <mxGeometry height="60" width="120" x="440" y="310" as="geometry" />
+        <mxCell id="UGLpp-kSMj_DFvheMoXC-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="订单信息 - 拖车 苏州-&amp;gt;上海" vertex="1">
+          <mxGeometry height="60" width="160" x="120" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="nVSupKvNfthibmRgLqKY-11" edge="1" parent="1" source="UGLpp-kSMj_DFvheMoXC-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UGLpp-kSMj_DFvheMoXC-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UGLpp-kSMj_DFvheMoXC-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="产品规则 - 拖车优惠CNY-200" vertex="1">
+          <mxGeometry height="60" width="160" x="120" y="470" as="geometry" />
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-3" edge="1" parent="1" source="nVSupKvNfthibmRgLqKY-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nVSupKvNfthibmRgLqKY-2">
           <mxGeometry relative="1" as="geometry" />
@@ -268,6 +277,12 @@
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="按Tariff计费（兜底）" vertex="1">
           <mxGeometry height="60" width="120" x="165" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="nVSupKvNfthibmRgLqKY-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;ul&gt;&lt;li&gt;费用项127拖车费&lt;/li&gt;&lt;li&gt;应收CNY1200&lt;/li&gt;&lt;li&gt;付款人：美的&lt;/li&gt;&lt;li&gt;收款公司：上海&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="60" width="190" x="690" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="nVSupKvNfthibmRgLqKY-9" edge="1" parent="1" source="UGLpp-kSMj_DFvheMoXC-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.167;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UGLpp-kSMj_DFvheMoXC-1">
+          <mxGeometry relative="1" x="0.0923" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
