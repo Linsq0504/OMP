@@ -598,14 +598,14 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;请CBS提供目前的TMS ECP接口，分析Schema，实现OMP-&amp;gt;CBS应收数据接口&lt;/font&gt;" vertex="1">
-          <mxGeometry height="60" width="383" x="227" y="245" as="geometry" />
+        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;CBS数据接口：&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;请CBS提供目前的TMS ECP接口，分析Schema，实现OMP-&amp;gt;CBS应收数据接口&lt;/font&gt;" vertex="1">
+          <mxGeometry height="74" width="383" x="227" y="252" as="geometry" />
         </mxCell>
-        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;请TMS、ECP分享计费逻辑，分析和设计如何在OMP实现&lt;/font&gt;" vertex="1">
-          <mxGeometry height="60" width="383" x="734" y="247" as="geometry" />
+        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;实现固收、偶发逻辑：&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;请TMS、ECP分享计费逻辑，分析和设计如何在OMP实现&lt;/font&gt;" vertex="1">
+          <mxGeometry height="74" width="383" x="733" y="252" as="geometry" />
         </mxCell>
-        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-size: 18px;&quot;&gt;梳理产品规则的相关逻辑，(目前)包括优惠和一口价规则&lt;/span&gt;" vertex="1">
-          <mxGeometry height="60" width="383" x="734" y="326" as="geometry" />
+        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;产品规则：&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;梳理产品规则的相关逻辑，(目前)包括优惠和一口价规则&lt;/span&gt;" vertex="1">
+          <mxGeometry height="74" width="383" x="736" y="354" as="geometry" />
         </mxCell>
         <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;确定框架方案后:&lt;/font&gt;" vertex="1">
           <mxGeometry height="30" width="237" x="63" y="104" as="geometry" />
@@ -614,13 +614,13 @@
           <mxGeometry height="60" width="383" x="227" y="172" as="geometry" />
         </mxCell>
         <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;计费逻辑&lt;/font&gt;" vertex="1">
-          <mxGeometry height="60" width="383" x="734" y="179" as="geometry" />
+          <mxGeometry height="60" width="383" x="733" y="172" as="geometry" />
         </mxCell>
-        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;实现与UCM的数据接口，包括校验和获取合约信息等能力&lt;/font&gt;" vertex="1">
-          <mxGeometry height="60" width="383" x="227" y="326" as="geometry" />
+        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;UCM接口：&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;实现与UCM的数据接口，包括校验和获取合约信息等能力&lt;/font&gt;" vertex="1">
+          <mxGeometry height="68" width="383" x="227" y="360" as="geometry" />
         </mxCell>
-        <mxCell id="uloiPyJA-tZkpCT3EA8--1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;对接PMP获取产品规则(下单时落地到订单)&lt;/font&gt;" vertex="1">
-          <mxGeometry height="60" width="383" x="227" y="407" as="geometry" />
+        <mxCell id="uloiPyJA-tZkpCT3EA8--1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;产品规则接口：&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;对接PMP获取产品规则(也可以下单时落到订单)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="383" x="227" y="469" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
