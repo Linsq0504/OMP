@@ -454,7 +454,7 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="UGLpp-kSMj_DFvheMoXC-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;" value="计费模块" vertex="1">
-          <mxGeometry height="101" width="260" x="380" y="364.5" as="geometry" />
+          <mxGeometry height="101" width="260" x="407" y="364.5" as="geometry" />
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-10" edge="1" parent="1" source="UGLpp-kSMj_DFvheMoXC-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UGLpp-kSMj_DFvheMoXC-1">
           <mxGeometry relative="1" x="-0.04" as="geometry" />
@@ -493,11 +493,10 @@
           <mxGeometry relative="1" x="-0.0418" as="geometry" />
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-14" edge="1" parent="1" source="nVSupKvNfthibmRgLqKY-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.004;entryY=0.159;entryDx=0;entryDy=0;entryPerimeter=0;" target="UGLpp-kSMj_DFvheMoXC-1">
-          <mxGeometry relative="1" x="-0.2419" as="geometry">
+          <mxGeometry relative="1" x="-0.244" as="geometry">
             <Array as="points">
-              <mxPoint x="340" y="220" />
-              <mxPoint x="340" y="380" />
-              <mxPoint x="360" y="380" />
+              <mxPoint x="360" y="215" />
+              <mxPoint x="360" y="380.6" />
             </Array>
             <mxPoint x="360" y="350" as="targetPoint" />
           </mxGeometry>
@@ -506,7 +505,7 @@
           <mxGeometry height="70" width="160" x="120" y="180" as="geometry" />
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;fillColor=#66FFFF;" value="&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;获取RateDate&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;校验订单信息有效性&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Call UCM校验合约有效性&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;按RateDate取合约或Tariff费率&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;结合订单信息、产品规则、费率完成计费&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
-          <mxGeometry height="110" width="260" x="380" y="470" as="geometry" />
+          <mxGeometry height="110" width="260" x="407" y="470" as="geometry" />
         </mxCell>
         <mxCell id="B-Osh_vSihPcR8XljRni-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;&lt;b&gt;加班费&lt;/b&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;费用code 128&lt;/li&gt;&lt;li&gt;应收CNY 600&lt;/li&gt;&lt;li&gt;付款人美的&lt;/li&gt;&lt;li&gt;收款公司 上海&lt;/li&gt;&lt;/ul&gt;" vertex="1">
           <mxGeometry height="110" width="140" x="760" y="430" as="geometry" />
