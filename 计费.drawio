@@ -620,7 +620,7 @@
           <mxGeometry height="60" width="383" x="227" y="326" as="geometry" />
         </mxCell>
         <mxCell id="uloiPyJA-tZkpCT3EA8--1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;对接PMP获取产品规则(下单时落地到订单)&lt;/font&gt;" vertex="1">
-          <mxGeometry height="60" width="383" x="227" y="415" as="geometry" />
+          <mxGeometry height="60" width="383" x="227" y="407" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
