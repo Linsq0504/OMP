@@ -449,7 +449,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="Nft9pcXT8YhsITK5JJXz" name="实现计算逻辑">
-    <mxGraphModel dx="1148" dy="582" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4000" pageHeight="5000" math="0" shadow="0">
+    <mxGraphModel dx="1378" dy="652" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4000" pageHeight="5000" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -474,17 +474,17 @@
         <mxCell id="nVSupKvNfthibmRgLqKY-3" edge="1" parent="1" source="nVSupKvNfthibmRgLqKY-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nVSupKvNfthibmRgLqKY-2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="nVSupKvNfthibmRgLqKY-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;特色产品/一口价产品&lt;/div&gt;锁定的所见即所得费率" vertex="1">
+        <mxCell id="nVSupKvNfthibmRgLqKY-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;特色产品/一口价产品&lt;/div&gt;OMP锁定的所见即所得费率" vertex="1">
           <mxGeometry height="60" width="150" x="150" y="750" as="geometry" />
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-5" edge="1" parent="1" source="nVSupKvNfthibmRgLqKY-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nVSupKvNfthibmRgLqKY-4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="nVSupKvNfthibmRgLqKY-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="按客户专属合约计费" vertex="1">
+        <mxCell id="nVSupKvNfthibmRgLqKY-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="客户专属合约" vertex="1">
           <mxGeometry height="60" width="120" x="165" y="875" as="geometry" />
         </mxCell>
-        <mxCell id="nVSupKvNfthibmRgLqKY-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="按Tariff计费（兜底）" vertex="1">
-          <mxGeometry height="60" width="120" x="165" y="1000" as="geometry" />
+        <mxCell id="nVSupKvNfthibmRgLqKY-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Tariff（兜底）" vertex="1">
+          <mxGeometry height="60" width="120" x="165" y="1070" as="geometry" />
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;b&gt;拖车费&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;费用code 127&lt;/li&gt;&lt;li&gt;应收CNY 1200&lt;/li&gt;&lt;li&gt;付款人 美的&lt;/li&gt;&lt;li&gt;收款公司 上海&lt;/li&gt;&lt;/ul&gt;" vertex="1">
           <mxGeometry height="110" width="140" x="760" y="300" as="geometry" />
@@ -535,8 +535,11 @@
         <mxCell id="E2KdufEAGVVWCqEw7xRE-1" parent="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="当前TMS的计费优先级" vertex="1">
           <mxGeometry height="30" width="140" x="50" y="700" as="geometry" />
         </mxCell>
-        <mxCell id="slyPeXyH42iKU0ppm0FO-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;偶发目前现状，大多数是手工触发计费的&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; -大多数手工录入&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space:pre&quot;&gt;&#x9;&#x9;&#x9;&lt;/span&gt;-由（供应商）提交偶发费用AP--- 供应商通过TMS提交偶发费用!&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space:pre&quot;&gt;&#x9;&#x9;&#x9;&lt;/span&gt;-口岸再与客户核对该偶发费用，客户如果确认&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space:pre&quot;&gt;&#x9;&#x9;&#x9;&lt;/span&gt;-生成应收&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space:pre&quot;&gt;&#x9;&#x9;&#x9;&#x9;&lt;/span&gt;-1 TMS功能 AR=AP ，每一笔AP的附加费都会请地服确认是否直接转为AR。&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space:pre&quot;&gt;&#x9;&#x9;&#x9;&#x9;&lt;/span&gt;-2 手工录入一笔AR&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; -3 基于合约、费率表计算，比如按箱燃油附加费，类似于FAF（类似于固收）&lt;/div&gt;" vertex="1">
-          <mxGeometry height="185" width="540" x="410" y="750" as="geometry" />
+        <mxCell id="slyPeXyH42iKU0ppm0FO-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;偶发目前现状，大多数是手工触发计费的&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;-由（供应商）提交偶发费用AP--- 供应商通过TMS提交偶发费用!&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space:pre&quot;&gt;&#x9;&#x9;&#x9;&lt;/span&gt;-口岸再与客户核对该偶发费用，客户如果确认&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;生成应收&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space:pre&quot;&gt;&#x9;&#x9;&#x9;&#x9;&lt;/span&gt;-1 (此类最多) AR就等于AP ，每一笔供应商提交的AP附加费，会请地服确认是否直接转为AR。&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;white-space:pre&quot;&gt;&#x9;&#x9;&#x9;&#x9;&lt;/span&gt;-2 地服手工录入一笔AR&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; -3 系统基于合约、费率表计算，比如按箱燃油附加费（类似于固收）&lt;/div&gt;" vertex="1">
+          <mxGeometry height="175" width="540" x="700" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="YOeFjFqV2QICVS91YMy_-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="客户共享合约" vertex="1">
+          <mxGeometry height="60" width="120" x="160" y="980" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
