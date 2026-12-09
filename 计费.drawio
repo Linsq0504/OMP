@@ -205,7 +205,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="ST1uzh7Xt2OKlMoyDIfx" name="整体架构">
-    <mxGraphModel dx="1378" dy="652" grid="0" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4000" pageHeight="5000" math="0" shadow="0">
+    <mxGraphModel dx="1653" dy="782" grid="0" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4000" pageHeight="5000" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -464,27 +464,27 @@
     </mxGraphModel>
   </diagram>
   <diagram id="Nft9pcXT8YhsITK5JJXz" name="实现计算逻辑">
-    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="4000" pageHeight="5000" math="0" shadow="0">
+    <mxGraphModel dx="1378" dy="652" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4000" pageHeight="5000" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="UGLpp-kSMj_DFvheMoXC-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;" value="计费模块" vertex="1">
-          <mxGeometry height="101" width="260" x="707" y="404.5" as="geometry" />
+          <mxGeometry height="101" width="260" x="652" y="254.5" as="geometry" />
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-10" edge="1" parent="1" source="UGLpp-kSMj_DFvheMoXC-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UGLpp-kSMj_DFvheMoXC-1">
           <mxGeometry relative="1" x="-0.04" as="geometry" />
         </mxCell>
         <mxCell id="UGLpp-kSMj_DFvheMoXC-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;b&gt;产品规则：&lt;/b&gt;&amp;nbsp;&lt;div&gt;&lt;ul&gt;&lt;li&gt;拖车优惠CNY-200&lt;/li&gt;&lt;li&gt;拖铁一口价1800&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="70" width="160" x="420" y="400" as="geometry" />
+          <mxGeometry height="70" width="160" x="365" y="250" as="geometry" />
         </mxCell>
         <mxCell id="UGLpp-kSMj_DFvheMoXC-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;b&gt;订单信息：&lt;/b&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;拖车 苏州-&amp;gt;上海&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;下单人：美的供应链&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="70" width="160" x="420" y="310" as="geometry" />
+          <mxGeometry height="70" width="160" x="365" y="160" as="geometry" />
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-11" edge="1" parent="1" source="UGLpp-kSMj_DFvheMoXC-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UGLpp-kSMj_DFvheMoXC-1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UGLpp-kSMj_DFvheMoXC-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;b&gt;合约信息：&lt;/b&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;费率：苏州-&amp;gt;上海CNY1200&lt;/span&gt;&lt;/li&gt;&lt;li&gt;甲方：美的&lt;/li&gt;&lt;li&gt;指定客户：美的供应链&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="115.5" width="160" x="420" y="490" as="geometry" />
+        <mxCell id="UGLpp-kSMj_DFvheMoXC-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;b&gt;合约信息：&lt;/b&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;运输费率：苏州-&amp;gt;上海CNY1200&lt;/span&gt;&lt;/li&gt;&lt;li&gt;加班费：CNY50/小时&lt;/li&gt;&lt;li&gt;甲方：美的&lt;/li&gt;&lt;li&gt;指定客户：美的供应链&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="115.5" width="160" x="365" y="340" as="geometry" />
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-3" edge="1" parent="1" source="nVSupKvNfthibmRgLqKY-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nVSupKvNfthibmRgLqKY-2">
           <mxGeometry relative="1" as="geometry" />
@@ -502,7 +502,7 @@
           <mxGeometry height="60" width="120" x="165" y="1070" as="geometry" />
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;b&gt;拖车费&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;费用code 127&lt;/li&gt;&lt;li&gt;应收CNY 1200&lt;/li&gt;&lt;li&gt;付款人 美的&lt;/li&gt;&lt;li&gt;收款公司 上海&lt;/li&gt;&lt;/ul&gt;" vertex="1">
-          <mxGeometry height="110" width="140" x="1060" y="340" as="geometry" />
+          <mxGeometry height="110" width="140" x="1005" y="190" as="geometry" />
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-9" edge="1" parent="1" source="UGLpp-kSMj_DFvheMoXC-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.33;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UGLpp-kSMj_DFvheMoXC-1">
           <mxGeometry relative="1" x="-0.0418" as="geometry" />
@@ -510,41 +510,41 @@
         <mxCell id="nVSupKvNfthibmRgLqKY-14" edge="1" parent="1" source="nVSupKvNfthibmRgLqKY-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.004;entryY=0.159;entryDx=0;entryDy=0;entryPerimeter=0;" target="UGLpp-kSMj_DFvheMoXC-1">
           <mxGeometry relative="1" x="-0.244" as="geometry">
             <Array as="points">
-              <mxPoint x="660" y="255" />
-              <mxPoint x="660" y="420.6" />
+              <mxPoint x="605" y="105" />
+              <mxPoint x="605" y="270.6" />
             </Array>
-            <mxPoint x="660" y="390" as="targetPoint" />
+            <mxPoint x="605" y="240" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;b&gt;基础数据:&lt;/b&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;箱型、品名、客户、&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;地理、&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;组织信息....&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="70" width="160" x="420" y="220" as="geometry" />
+          <mxGeometry height="70" width="160" x="365" y="70" as="geometry" />
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;fillColor=#66FFFF;" value="&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;获取RateDate&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;校验订单信息有效性&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Call UCM校验合约有效性&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;按RateDate取合约或Tariff费率&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;结合订单信息、产品规则、费率完成计费&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
-          <mxGeometry height="110" width="260" x="707" y="510" as="geometry" />
+          <mxGeometry height="110" width="260" x="652" y="360" as="geometry" />
         </mxCell>
         <mxCell id="B-Osh_vSihPcR8XljRni-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;&lt;b&gt;加班费&lt;/b&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;费用code 128&lt;/li&gt;&lt;li&gt;应收CNY 600&lt;/li&gt;&lt;li&gt;付款人美的&lt;/li&gt;&lt;li&gt;收款公司 上海&lt;/li&gt;&lt;/ul&gt;" vertex="1">
-          <mxGeometry height="110" width="140" x="1060" y="470" as="geometry" />
+          <mxGeometry height="110" width="140" x="1005" y="320" as="geometry" />
         </mxCell>
         <mxCell id="B-Osh_vSihPcR8XljRni-4" edge="1" parent="1" source="UGLpp-kSMj_DFvheMoXC-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="1050" y="455" as="targetPoint" />
+            <mxPoint x="995" y="305" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="B-Osh_vSihPcR8XljRni-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;..........&lt;/b&gt;" vertex="1">
-          <mxGeometry height="30" width="60" x="1070" y="600" as="geometry" />
+          <mxGeometry height="30" width="60" x="1015" y="450" as="geometry" />
         </mxCell>
         <mxCell id="B-Osh_vSihPcR8XljRni-6" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
           <mxGeometry relative="1" x="0.4286" as="geometry">
             <Array as="points">
-              <mxPoint x="1230" y="460" />
-              <mxPoint x="1230" y="460" />
+              <mxPoint x="1175" y="310" />
+              <mxPoint x="1175" y="310" />
             </Array>
-            <mxPoint x="1260" y="460" as="sourcePoint" />
-            <mxPoint x="1340" y="460" as="targetPoint" />
+            <mxPoint x="1205" y="310" as="sourcePoint" />
+            <mxPoint x="1285" y="310" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="B-Osh_vSihPcR8XljRni-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;" value="&lt;b&gt;CBS&lt;/b&gt;" vertex="1">
-          <mxGeometry height="101" width="260" x="1370" y="410" as="geometry" />
+          <mxGeometry height="101" width="260" x="1315" y="260" as="geometry" />
         </mxCell>
         <mxCell id="E2KdufEAGVVWCqEw7xRE-1" parent="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="当前TMS的计费优先级" vertex="1">
           <mxGeometry height="30" width="140" x="50" y="700" as="geometry" />
@@ -554,6 +554,12 @@
         </mxCell>
         <mxCell id="YOeFjFqV2QICVS91YMy_-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="客户共享合约" vertex="1">
           <mxGeometry height="60" width="120" x="160" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="HRvymn0HCJ68zn86LwOf-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;align=left;" value="固收、可按动作指令计算的偶发" vertex="1">
+          <mxGeometry height="40" width="220" x="365" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="HRvymn0HCJ68zn86LwOf-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;b&gt;动作指令：&lt;/b&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;申请计收加班费&lt;/li&gt;&lt;li&gt;加班时间：24小时&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" x="200" y="160" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
