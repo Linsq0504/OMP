@@ -588,8 +588,8 @@
         <mxCell id="HRvymn0HCJ68zn86LwOf-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;b&gt;偶发动作指令：&lt;/b&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;申请计收加班费&lt;/li&gt;&lt;li&gt;加班时间：24小时&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="70" width="160" x="200" y="530" as="geometry" />
         </mxCell>
-        <mxCell id="QT6VAZOHgmxNwpFhVw58-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;align=left;" value="二、客服查看订单应收，确认后完成商务审核，推送应收到CBS" vertex="1">
-          <mxGeometry height="40" width="370" x="140" y="750" as="geometry" />
+        <mxCell id="QT6VAZOHgmxNwpFhVw58-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;align=left;" value="二、客服查看订单应收，审核确认后推送应收到CBS" vertex="1">
+          <mxGeometry height="40" width="370" x="150" y="710" as="geometry" />
         </mxCell>
         <mxCell id="QT6VAZOHgmxNwpFhVw58-2" edge="1" parent="1" source="HRvymn0HCJ68zn86LwOf-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.003;entryY=0.901;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UGLpp-kSMj_DFvheMoXC-1">
           <mxGeometry relative="1" x="0.0024" as="geometry">
