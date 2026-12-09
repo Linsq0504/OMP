@@ -547,7 +547,7 @@
           <mxGeometry height="70" width="160" x="200" y="120" as="geometry" />
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;fillColor=#66FFFF;" value="&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;获取RateDate&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;校验订单信息有效性&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Call UCM校验合约有效性&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;按RateDate取合约或Tariff费率&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;结合订单信息、产品规则、费率完成计费&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
-          <mxGeometry height="110" width="260" x="487" y="440" as="geometry" />
+          <mxGeometry height="110" width="260" x="487" y="420" as="geometry" />
         </mxCell>
         <mxCell id="B-Osh_vSihPcR8XljRni-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;&lt;b&gt;加班费&lt;/b&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;费用code 128&lt;/li&gt;&lt;li&gt;应收CNY 600&lt;/li&gt;&lt;li&gt;付款人 美的&lt;/li&gt;&lt;li&gt;收款公司 上海&lt;/li&gt;&lt;/ul&gt;" vertex="1">
           <mxGeometry height="110" width="140" x="865" y="370" as="geometry" />
