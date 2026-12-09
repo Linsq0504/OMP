@@ -617,6 +617,12 @@
         <mxCell id="JebRXu4dkdfKdpYCgN-w-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#66FFFF;" value="推送CBS" vertex="1">
           <mxGeometry height="30" width="90" x="2160" y="1100" as="geometry" />
         </mxCell>
+        <mxCell id="JebRXu4dkdfKdpYCgN-w-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#66FFFF;" value="计费" vertex="1">
+          <mxGeometry height="30" width="90" x="1360" y="1190" as="geometry" />
+        </mxCell>
+        <mxCell id="JebRXu4dkdfKdpYCgN-w-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="Rate Date:&lt;div&gt;海运&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; ETD&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;2026/12/9&lt;/div&gt;&lt;div&gt;出口拖车&amp;nbsp; &amp;nbsp;预约时间&amp;nbsp; &amp;nbsp; &amp;nbsp;2026/12/9 12:00&lt;/div&gt;&lt;div&gt;出口铁路&amp;nbsp; &amp;nbsp;发车时间&amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;2026/12/9 16:00&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="240" x="1450" y="820" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
