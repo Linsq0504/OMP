@@ -555,7 +555,7 @@
           <mxGeometry height="60" width="120" x="165" y="1070" as="geometry" />
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;b&gt;拖车费&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;费用code 127&lt;/li&gt;&lt;li&gt;应收CNY 1200&lt;/li&gt;&lt;li&gt;付款人 美的&lt;/li&gt;&lt;li&gt;收款公司 上海&lt;/li&gt;&lt;/ul&gt;" vertex="1">
-          <mxGeometry height="110" width="140" x="1020" y="190" as="geometry" />
+          <mxGeometry height="110" width="140" x="1030" y="190" as="geometry" />
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-9" edge="1" parent="1" source="UGLpp-kSMj_DFvheMoXC-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.33;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UGLpp-kSMj_DFvheMoXC-1">
           <mxGeometry relative="1" x="-0.0418" as="geometry" />
@@ -576,15 +576,15 @@
           <mxGeometry height="110" width="260" x="652" y="360" as="geometry" />
         </mxCell>
         <mxCell id="B-Osh_vSihPcR8XljRni-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;&lt;b&gt;加班费&lt;/b&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;费用code 128&lt;/li&gt;&lt;li&gt;应收CNY 600&lt;/li&gt;&lt;li&gt;付款人 美的&lt;/li&gt;&lt;li&gt;收款公司 上海&lt;/li&gt;&lt;/ul&gt;" vertex="1">
-          <mxGeometry height="110" width="140" x="1020" y="320" as="geometry" />
+          <mxGeometry height="110" width="140" x="1030" y="320" as="geometry" />
         </mxCell>
         <mxCell id="B-Osh_vSihPcR8XljRni-4" edge="1" parent="1" source="UGLpp-kSMj_DFvheMoXC-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="995" y="305" as="targetPoint" />
+            <mxPoint x="1020" y="305" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="B-Osh_vSihPcR8XljRni-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;..........&lt;/b&gt;" vertex="1">
-          <mxGeometry height="30" width="60" x="1030" y="450" as="geometry" />
+          <mxGeometry height="30" width="60" x="1040" y="450" as="geometry" />
         </mxCell>
         <mxCell id="B-Osh_vSihPcR8XljRni-6" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
           <mxGeometry relative="1" x="0.4286" as="geometry">
