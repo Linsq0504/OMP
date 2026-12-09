@@ -492,6 +492,9 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="QT6VAZOHgmxNwpFhVw58-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="60" width="140" x="865" y="500" as="geometry" />
+        </mxCell>
         <mxCell id="UGLpp-kSMj_DFvheMoXC-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;" value="计费模块" vertex="1">
           <mxGeometry height="101" width="260" x="487" y="304.5" as="geometry" />
         </mxCell>
@@ -555,7 +558,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="B-Osh_vSihPcR8XljRni-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;..........&lt;/b&gt;" vertex="1">
-          <mxGeometry height="30" width="60" x="875" y="500" as="geometry" />
+          <mxGeometry height="30" width="60" x="890" y="515" as="geometry" />
         </mxCell>
         <mxCell id="B-Osh_vSihPcR8XljRni-6" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
           <mxGeometry relative="1" x="0.4286" as="geometry">
@@ -580,7 +583,7 @@
           <mxGeometry height="60" width="120" x="1510" y="1160" as="geometry" />
         </mxCell>
         <mxCell id="HRvymn0HCJ68zn86LwOf-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;align=left;" value="一、计算固收和按偶发动作指令计算偶发" vertex="1">
-          <mxGeometry height="40" width="220" x="140" y="20" as="geometry" />
+          <mxGeometry height="40" width="220" x="150" y="40" as="geometry" />
         </mxCell>
         <mxCell id="HRvymn0HCJ68zn86LwOf-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;b&gt;偶发动作指令：&lt;/b&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;申请计收加班费&lt;/li&gt;&lt;li&gt;加班时间：24小时&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="70" width="160" x="200" y="530" as="geometry" />
