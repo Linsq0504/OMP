@@ -205,7 +205,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="ST1uzh7Xt2OKlMoyDIfx" name="整体架构">
-    <mxGraphModel dx="1489" dy="705" grid="0" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4000" pageHeight="5000" math="0" shadow="0">
+    <mxGraphModel dx="1378" dy="652" grid="0" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4000" pageHeight="5000" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -323,8 +323,8 @@
         <mxCell id="ccvuPplhE-68nOtjbNWV-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;" value="PMP" vertex="1">
           <mxGeometry height="60" width="120" x="1014" y="569" as="geometry" />
         </mxCell>
-        <mxCell id="ccvuPplhE-68nOtjbNWV-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="全链逻辑/产品-订单&amp;nbsp;" vertex="1">
-          <mxGeometry height="30" width="112" x="1011" y="396" as="geometry" />
+        <mxCell id="ccvuPplhE-68nOtjbNWV-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="全链逻辑/产品-订单&amp;nbsp;&lt;div&gt;实现现有的各资源系统的计费能力，并且拓展结合产品规则的计费逻辑&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="424" x="1012" y="389" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
