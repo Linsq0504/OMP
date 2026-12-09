@@ -368,6 +368,35 @@
       </root>
     </mxGraphModel>
   </diagram>
+  <diagram id="kajTtPqxnU_OeefDqSFA" name="ToDo">
+    <mxGraphModel dx="1653" dy="782" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3000" pageHeight="4000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;CBS数据接口：&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;请CBS提供目前的TMS ECP接口，分析Schema，实现OMP-&amp;gt;CBS应收数据接口&lt;/font&gt;" vertex="1">
+          <mxGeometry height="74" width="383" x="338" y="298" as="geometry" />
+        </mxCell>
+        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;实现固收、偶发逻辑：&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;请TMS、ECP分享计费逻辑，分析和设计如何在OMP实现&lt;/font&gt;" vertex="1">
+          <mxGeometry height="74" width="383" x="844" y="298" as="geometry" />
+        </mxCell>
+        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;产品规则：&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;梳理产品规则的相关逻辑，(目前)包括优惠和一口价规则&lt;/span&gt;" vertex="1">
+          <mxGeometry height="74" width="383" x="847" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;接口&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="383" x="338" y="218" as="geometry" />
+        </mxCell>
+        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;计费逻辑&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="383" x="844" y="218" as="geometry" />
+        </mxCell>
+        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;UCM接口：&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;实现与UCM的数据接口，包括校验和获取合约信息等能力&lt;/font&gt;" vertex="1">
+          <mxGeometry height="68" width="383" x="338" y="406" as="geometry" />
+        </mxCell>
+        <mxCell id="uloiPyJA-tZkpCT3EA8--1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;产品规则接口：&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;对接PMP获取产品规则(也可以下单时落到订单)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="383" x="338" y="515" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
   <diagram name="费用分类" id="QsBL2l2GIi-kOqyNIU9Z">
     <mxGraphModel dx="1992" dy="942" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4000" pageHeight="5000" math="0" shadow="0">
       <root>
@@ -508,7 +537,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="UGLpp-kSMj_DFvheMoXC-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;b&gt;合约信息：&lt;/b&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;运输费率：苏州-&amp;gt;上海CNY1200&lt;/span&gt;&lt;/li&gt;&lt;li&gt;加班费：CNY50/小时&lt;/li&gt;&lt;li&gt;甲方：美的&lt;/li&gt;&lt;li&gt;指定客户：美的供应链&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="115.5" width="160" x="365" y="340" as="geometry" />
+          <mxGeometry height="125.5" width="160" x="365" y="330" as="geometry" />
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-3" edge="1" parent="1" source="nVSupKvNfthibmRgLqKY-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nVSupKvNfthibmRgLqKY-2">
           <mxGeometry relative="1" as="geometry" />
@@ -526,7 +555,7 @@
           <mxGeometry height="60" width="120" x="165" y="1070" as="geometry" />
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;b&gt;拖车费&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;费用code 127&lt;/li&gt;&lt;li&gt;应收CNY 1200&lt;/li&gt;&lt;li&gt;付款人 美的&lt;/li&gt;&lt;li&gt;收款公司 上海&lt;/li&gt;&lt;/ul&gt;" vertex="1">
-          <mxGeometry height="110" width="140" x="1005" y="190" as="geometry" />
+          <mxGeometry height="110" width="140" x="1020" y="190" as="geometry" />
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-9" edge="1" parent="1" source="UGLpp-kSMj_DFvheMoXC-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.33;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UGLpp-kSMj_DFvheMoXC-1">
           <mxGeometry relative="1" x="-0.0418" as="geometry" />
@@ -540,14 +569,14 @@
             <mxPoint x="605" y="240" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="nVSupKvNfthibmRgLqKY-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;b&gt;基础数据:&lt;/b&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;箱型、品名、客户、&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;地理、&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;组织信息....&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="nVSupKvNfthibmRgLqKY-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;b&gt;关联数据:&lt;/b&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;箱型、品名、客户、&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;地理、&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;组织信息....&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="70" width="160" x="365" y="70" as="geometry" />
         </mxCell>
         <mxCell id="nVSupKvNfthibmRgLqKY-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;fillColor=#66FFFF;" value="&lt;ol&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;获取RateDate&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;校验订单信息有效性&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Call UCM校验合约有效性&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;按RateDate取合约或Tariff费率&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;结合订单信息、产品规则、费率完成计费&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
           <mxGeometry height="110" width="260" x="652" y="360" as="geometry" />
         </mxCell>
-        <mxCell id="B-Osh_vSihPcR8XljRni-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;&lt;b&gt;加班费&lt;/b&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;费用code 128&lt;/li&gt;&lt;li&gt;应收CNY 600&lt;/li&gt;&lt;li&gt;付款人美的&lt;/li&gt;&lt;li&gt;收款公司 上海&lt;/li&gt;&lt;/ul&gt;" vertex="1">
-          <mxGeometry height="110" width="140" x="1005" y="320" as="geometry" />
+        <mxCell id="B-Osh_vSihPcR8XljRni-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;&lt;b&gt;加班费&lt;/b&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;费用code 128&lt;/li&gt;&lt;li&gt;应收CNY 600&lt;/li&gt;&lt;li&gt;付款人 美的&lt;/li&gt;&lt;li&gt;收款公司 上海&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="110" width="140" x="1020" y="320" as="geometry" />
         </mxCell>
         <mxCell id="B-Osh_vSihPcR8XljRni-4" edge="1" parent="1" source="UGLpp-kSMj_DFvheMoXC-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
           <mxGeometry relative="1" as="geometry">
@@ -555,20 +584,20 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="B-Osh_vSihPcR8XljRni-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;..........&lt;/b&gt;" vertex="1">
-          <mxGeometry height="30" width="60" x="1015" y="450" as="geometry" />
+          <mxGeometry height="30" width="60" x="1030" y="450" as="geometry" />
         </mxCell>
         <mxCell id="B-Osh_vSihPcR8XljRni-6" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
           <mxGeometry relative="1" x="0.4286" as="geometry">
             <Array as="points">
-              <mxPoint x="1175" y="310" />
-              <mxPoint x="1175" y="310" />
+              <mxPoint x="1175" y="305" />
+              <mxPoint x="1175" y="305" />
             </Array>
-            <mxPoint x="1205" y="310" as="sourcePoint" />
-            <mxPoint x="1285" y="310" as="targetPoint" />
+            <mxPoint x="1205" y="305" as="sourcePoint" />
+            <mxPoint x="1285" y="305" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="B-Osh_vSihPcR8XljRni-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;" value="&lt;b&gt;CBS&lt;/b&gt;" vertex="1">
-          <mxGeometry height="101" width="260" x="1315" y="260" as="geometry" />
+          <mxGeometry height="101" width="260" x="1300" y="254.5" as="geometry" />
         </mxCell>
         <mxCell id="E2KdufEAGVVWCqEw7xRE-1" parent="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="当前TMS的计费优先级" vertex="1">
           <mxGeometry height="30" width="140" x="50" y="700" as="geometry" />
@@ -579,40 +608,11 @@
         <mxCell id="YOeFjFqV2QICVS91YMy_-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="客户共享合约" vertex="1">
           <mxGeometry height="60" width="120" x="160" y="980" as="geometry" />
         </mxCell>
-        <mxCell id="HRvymn0HCJ68zn86LwOf-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;align=left;" value="固收、可按动作指令计算的偶发" vertex="1">
-          <mxGeometry height="40" width="220" x="190" y="10" as="geometry" />
+        <mxCell id="HRvymn0HCJ68zn86LwOf-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;align=left;" value="固收和按动作指令计算的偶发" vertex="1">
+          <mxGeometry height="40" width="220" x="652" y="175" as="geometry" />
         </mxCell>
         <mxCell id="HRvymn0HCJ68zn86LwOf-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;b&gt;动作指令：&lt;/b&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;申请计收加班费&lt;/li&gt;&lt;li&gt;加班时间：24小时&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="70" width="160" x="200" y="160" as="geometry" />
-        </mxCell>
-      </root>
-    </mxGraphModel>
-  </diagram>
-  <diagram id="kajTtPqxnU_OeefDqSFA" name="ToDo">
-    <mxGraphModel dx="1653" dy="782" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3000" pageHeight="4000" math="0" shadow="0">
-      <root>
-        <mxCell id="0" />
-        <mxCell id="1" parent="0" />
-        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;CBS数据接口：&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;请CBS提供目前的TMS ECP接口，分析Schema，实现OMP-&amp;gt;CBS应收数据接口&lt;/font&gt;" vertex="1">
-          <mxGeometry height="74" width="383" x="338" y="298" as="geometry" />
-        </mxCell>
-        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;实现固收、偶发逻辑：&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;请TMS、ECP分享计费逻辑，分析和设计如何在OMP实现&lt;/font&gt;" vertex="1">
-          <mxGeometry height="74" width="383" x="844" y="298" as="geometry" />
-        </mxCell>
-        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;产品规则：&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;梳理产品规则的相关逻辑，(目前)包括优惠和一口价规则&lt;/span&gt;" vertex="1">
-          <mxGeometry height="74" width="383" x="847" y="400" as="geometry" />
-        </mxCell>
-        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;接口&lt;/font&gt;" vertex="1">
-          <mxGeometry height="60" width="383" x="338" y="218" as="geometry" />
-        </mxCell>
-        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FFFF;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;计费逻辑&lt;/font&gt;" vertex="1">
-          <mxGeometry height="60" width="383" x="844" y="218" as="geometry" />
-        </mxCell>
-        <mxCell id="OoQJ_0QeDVQ6AfX7Vfub-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;UCM接口：&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;实现与UCM的数据接口，包括校验和获取合约信息等能力&lt;/font&gt;" vertex="1">
-          <mxGeometry height="68" width="383" x="338" y="406" as="geometry" />
-        </mxCell>
-        <mxCell id="uloiPyJA-tZkpCT3EA8--1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;div style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;产品规则接口：&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;对接PMP获取产品规则(也可以下单时落到订单)&lt;/font&gt;" vertex="1">
-          <mxGeometry height="60" width="383" x="338" y="515" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
