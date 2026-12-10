@@ -621,7 +621,7 @@
           <mxGeometry height="30" width="90" x="2190" y="832" as="geometry" />
         </mxCell>
         <mxCell id="JebRXu4dkdfKdpYCgN-w-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="Rate Date:&lt;div&gt;海运&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;ETD&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; 2026/12/9&lt;/div&gt;&lt;div&gt;出口拖车&amp;nbsp; &amp;nbsp;运输时间&amp;nbsp; &amp;nbsp; &amp;nbsp;2026/12/9 12:00&lt;/div&gt;&lt;div&gt;出口铁路&amp;nbsp; &amp;nbsp;运输时间&amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;2026/12/9 16:00&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="240" x="1450" y="812" as="geometry" />
+          <mxGeometry height="60" width="240" x="1440" y="810" as="geometry" />
         </mxCell>
         <mxCell id="JebRXu4dkdfKdpYCgN-w-11" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1.002;entryY=0.192;entryDx=0;entryDy=0;entryPerimeter=0;" target="JebRXu4dkdfKdpYCgN-w-3" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
