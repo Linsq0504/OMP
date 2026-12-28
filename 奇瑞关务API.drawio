@@ -4,7 +4,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="UCIl9B7ZM9lppS3tv8Jn-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;订单&lt;/font&gt;" vertex="1">
+        <mxCell id="UCIl9B7ZM9lppS3tv8Jn-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;订单&lt;/font&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="80" y="150" as="geometry" />
         </mxCell>
         <mxCell id="UCIl9B7ZM9lppS3tv8Jn-7" edge="1" parent="1" source="UCIl9B7ZM9lppS3tv8Jn-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UCIl9B7ZM9lppS3tv8Jn-8">
@@ -12,29 +12,43 @@
             <mxPoint x="810" y="270" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="UCIl9B7ZM9lppS3tv8Jn-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;关务委托1 --- 提单号1&lt;/font&gt;" vertex="1">
+        <mxCell id="UCIl9B7ZM9lppS3tv8Jn-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;关务委托1 --- 提单号1&lt;/font&gt;" vertex="1">
           <mxGeometry height="60" width="150" x="130" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="UCIl9B7ZM9lppS3tv8Jn-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;关务委托2 --- 提单号2&lt;/font&gt;" vertex="1">
-          <mxGeometry height="60" width="150" x="130" y="330" as="geometry" />
+        <mxCell id="aeMHI-rY673xJdgwqvGJ-3" edge="1" parent="1" source="UCIl9B7ZM9lppS3tv8Jn-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aeMHI-rY673xJdgwqvGJ-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="320" y="380" />
+              <mxPoint x="320" y="580" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="UCIl9B7ZM9lppS3tv8Jn-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;OMP&lt;/font&gt;" vertex="1">
+        <mxCell id="UCIl9B7ZM9lppS3tv8Jn-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;关务委托2 --- 提单号2&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="130" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="UCIl9B7ZM9lppS3tv8Jn-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;OMP&lt;/font&gt;" vertex="1">
           <mxGeometry height="60" width="380" x="50" y="70" as="geometry" />
         </mxCell>
-        <mxCell id="UCIl9B7ZM9lppS3tv8Jn-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;ECP&lt;/font&gt;" vertex="1">
+        <mxCell id="UCIl9B7ZM9lppS3tv8Jn-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;ECP&lt;/font&gt;" vertex="1">
           <mxGeometry height="60" width="380" x="830" y="70" as="geometry" />
         </mxCell>
         <mxCell id="UCIl9B7ZM9lppS3tv8Jn-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;关务委托1&amp;nbsp;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="60" width="150" x="870" y="240" as="geometry" />
+          <mxGeometry height="60" width="150" x="880" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="UCIl9B7ZM9lppS3tv8Jn-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;报关单1&lt;/font&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt; --- 提单号1&lt;/span&gt;" vertex="1">
-          <mxGeometry height="60" width="150" x="1030" y="330" as="geometry" />
+        <mxCell id="UCIl9B7ZM9lppS3tv8Jn-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;报关单1&lt;/font&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt; --- 提单号1 ---已放行&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="190" x="990" y="320" as="geometry" />
         </mxCell>
-        <mxCell id="UCIl9B7ZM9lppS3tv8Jn-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;报关单2&lt;/font&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt; --- 提单号1&lt;/span&gt;" vertex="1">
-          <mxGeometry height="60" width="150" x="1030" y="420" as="geometry" />
+        <mxCell id="UCIl9B7ZM9lppS3tv8Jn-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;报关单2&lt;/font&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt; --- 提单号1 ---&lt;/span&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;已放行&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="190" x="990" y="390" as="geometry" />
         </mxCell>
-        <mxCell id="UCIl9B7ZM9lppS3tv8Jn-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;报关单3&lt;/font&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt; --- 提单号1&lt;/span&gt;" vertex="1">
-          <mxGeometry height="60" width="150" x="1030" y="510" as="geometry" />
+        <mxCell id="UCIl9B7ZM9lppS3tv8Jn-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;报关单3&lt;/font&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt; --- 提单号1 ---&lt;/span&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;已放行&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="190" x="990" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="aeMHI-rY673xJdgwqvGJ-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;关务委托2&amp;nbsp;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="880" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="aeMHI-rY673xJdgwqvGJ-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;报关单4&lt;/font&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;&amp;nbsp;--- 提单号2 ---&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;已放行&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="190" x="990" y="620" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
